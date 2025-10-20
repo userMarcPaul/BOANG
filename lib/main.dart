@@ -1,7 +1,7 @@
-import 'domain/entities/user_entity.dart';
+import 'features/feature1/domain/entities/guide_profile.dart';
 import 'domain/usecases/sign_in_user.dart';
-import 'domain/repositories/user_repository.dart';
-import 'core/failures.dart';
+import 'features/feature1/domain/repositories/adventure_repository.dart';
+import 'core/error/failures.dart';
 import 'package:dartz/dartz.dart';
 
 /// Temporary fake implementation (for testing only)
